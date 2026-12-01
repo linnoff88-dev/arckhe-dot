@@ -1,27 +1,14 @@
-# OpenAI Dots ê¢â¬â anêÂ¡lise e crêÂ­ticas
+# OpenAI Dots — análise e críticas
 
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
+**🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
+[![OpenAI Dots — análise e críticas](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-dot/guia/)
 
-**ê°Å¸â¡Â§ê°Å¸â¡Â· [PortuguêÂªs](README.md) êÂ· ê°Å¸â¡Âºê°Å¸â¡Â¸ [English](README.en.md) êÂ· ê°Å¸â¡Âªê°Å¸â¡Â¸ [EspaêÂ±ol](README.es.md)**
+Análise independente do **Dots**, o assistente sempre ativo da OpenAI lançado no DevDay (29/09/2026): o que é, como ativar, comparativo com Muse, Grokbot e Hermes Agent, bugs, preço e quem está criticando — e por quê. Base: 5 vídeos de criadores + pesquisa web (01/10/2026).
 
-[![OpenAI Dots ê¢â¬â anêÂ¡lise e crêÂ­ticas](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/
+## 📖 Página
 
-AnêÂ¡lise independente do **Dots**, o assistente sempre ativo da OpenAI lanêÂ§ado no DevDay (29/09/2026): o que êÂ©, como ativar, comparativo com Muse, Grokbot e Hermes Agent, bugs, preêÂ§o e quem estêÂ¡ criticando ê¢â¬â e por quêÂª. Base: 5 vêÂ­deos de criadores + pesquisa web (01/10/2026).
-
-## ê°Å¸ââ PêÂ¡gina
-
-**https://linnoff88-dev.github.io/
+**https://linnoff88-dev.github.io/arckhe-dot/guia/**
 
 ---
-[ARCKHê AI](https://ARCKHê AI)
-
----
-
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
+[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-dot)
