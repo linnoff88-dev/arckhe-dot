@@ -11,4 +11,4 @@ Independent analysis of **Dots**, OpenAI's always-on assistant launched at DevDa
 **https://linnoff88-dev.github.io/arckhe-dot/
 
 ---
-[ARCKHÉ AI](https://ARCKHÉ AI)
+[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/)

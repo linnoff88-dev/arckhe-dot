@@ -11,4 +11,4 @@ Análisis independiente de **Dots**, el asistente siempre activo de OpenAI lanza
 **https://linnoff88-dev.github.io/arckhe-dot/
 
 ---
-[ARCKHÉ AI](https://ARCKHÉ AI)
+[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/)
